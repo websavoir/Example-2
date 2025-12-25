@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Strands Salon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: '#D4AF37',
+              beige: '#F5F5DC',
+              dark: '#1A1A1A',
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-beige text-dark font-serif">
+    <custom-navbar></custom-navbar>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-screen flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 bg-black opacity-40"></div>
+            <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-full h-full bg-[url('http://static.photos/black/1200x630/42')] bg-cover bg-center animate-fadeIn"></div>
+            </div>
+            <div class="relative z-10 text-center px-4">
+                <h1 class="text-5xl md:text-7xl font-light text-gold mb-6 animate-slideUp">Golden Strands</h1>
+                <p class="text-xl md:text-2xl text-beige mb-8 max-w-2xl mx-auto animate-slideUp delay-100">Where luxury meets haircare perfection</p>
+                <a href="#services" class="bg-transparent border border-gold text-gold px-8 py-3 hover:bg-gold hover:text-dark transition-all duration-300 animate-slideUp delay-200">Explore Services</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl md:text-4xl text-center text-gold mb-16">Our Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="service-card bg-dark text-beige p-8 rounded-sm hover:translate-y-2 transition-transform duration-300">
+                        <i data-feather="scissors" class="text-gold w-12 h-12 mb-4"></i>
+                        <h3 class="text-2xl text-gold mb-4">Haircuts</h3>
+                        <p class="mb-6">Precision cuts tailored to your unique style and facial structure.</p>
+                        <a href="#" class="text-gold hover:underline">Learn more</a>
+                    </div>
+                    <div class="service-card bg-dark text-beige p-8 rounded-sm hover:translate-y-2 transition-transform duration-300">
+                        <i data-feather="droplet" class="text-gold w-12 h-12 mb-4"></i>
+                        <h3 class="text-2xl text-gold mb-4">Coloring</h3>
+                        <p class="mb-6">Expert color services using only premium products for vibrant results.</p>
+                        <a href="#" class="text-gold hover:underline">Learn more</a>
+                    </div>
+                    <div class="service-card bg-dark text-beige p-8 rounded-sm hover:translate-y-2 transition-transform duration-300">
+                        <i data-feather="shield" class="text-gold w-12 h-12 mb-4"></i>
+                        <h3 class="text-2xl text-gold mb-4">Treatments</h3>
+                        <p class="mb-6">Luxurious treatments to restore and maintain hair health.</p>
+                        <a href="#" class="text-gold hover:underline">Learn more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="py-20 bg-dark text-beige">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10 animate-fadeIn">
+                        <h2 class="text-3xl md:text-4xl text-gold mb-6">Our Story</h2>
+                        <p class="mb-6">Founded in 2010, Golden Strands has been redefining luxury haircare with our meticulous attention to detail and commitment to excellence.</p>
+                        <p class="mb-8">Our team of master stylists brings international experience and artistic vision to every service.</p>
+                        <a href="#" class="border border-gold text-gold px-6 py-2 hover:bg-gold hover:text-dark transition-all duration-300">Meet Our Team</a>
+                    </div>
+                    <div class="md:w-1/2 h-96 bg-[url('http://static.photos/black/640x360/7')] bg-cover bg-center rounded-sm animate-fadeIn delay-100"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-20 px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl text-gold mb-16">Client Experiences</h2>
+                <div class="testimonial-slider relative overflow-hidden h-64">
+                    <div class="testimonial-slide absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-500">
+                        <blockquote class="max-w-2xl mx-auto">
+                            <p class="text-xl italic mb-6">"The best salon experience I've ever had. The attention to detail is unmatched."</p>
+                            <footer class="text-gold">— Sophia R.</footer>
+                        </blockquote>
+                    </div>
+                    <div class="testimonial-slide absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-500">
+                        <blockquote class="max-w-2xl mx-auto">
+                            <p class="text-xl italic mb-6">"My color has never looked better. The stylists are true artists."</p>
+                            <footer class="text-gold">— Michael T.</footer>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
